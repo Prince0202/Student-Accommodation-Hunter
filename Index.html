@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StudentStay | Find Student Accommodation Easily</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>StudentStay</h1>
+    <p>Find student accommodation without the stress</p>
+</header>
+
+<section class="search-section">
+    <input type="text" id="locationInput" placeholder="Search by location">
+    <select id="priceInput">
+        <option value="">Any Price</option>
+        <option value="3000">Up to R3,000</option>
+        <option value="5000">Up to R5,000</option>
+        <option value="8000">Up to R8,000</option>
+    </select>
+    <button onclick="searchListings()">Search</button>
+</section>
+
+<section class="listings" id="listingsContainer">
+    <!-- Listings will be injected here -->
+</section>
+
+<footer>
+    <p>© 2026 StudentStay | Built for students</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
